@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Brandon Todd Ngo 👋
 
-<!--
-**luckyboy27/luckyboy27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Data Engineering | Automation
 
-Here are some ideas to get you started:
+I'm a Software Engineer with a background in Electronics Systems Engineering and experience in software development, data engineering, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building reliable software solutions, solving technical problems, developing efficient systems, and continuously learning new technologies.
+
+### 👨‍💻 About Me
+
+- 💼 Software Engineer
+- 🎓 Background in Electronics Systems Engineering
+- ⚙️ Interested in Software Development, DevOps, and Automation
+- 🚀 Passionate about building scalable and efficient solutions
+- 📚 Always learning and exploring new technologies
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C / C++
+- Java
+- SQL
+- JavaScript
+
+**Development & Tools**
+- Git & GitHub
+- Linux
+- REST APIs
+- Docker
+- CI/CD
+
+**Areas of Interest**
+- Software Engineering
+- Data Engineering
+- DevOps & Automation
+- Backend Development
+- Cloud Technologies
+
+### 📫 Contact
+
+- **Name:** Brandon Todd Ngo
+- **Email:** brandontoddngo133@outlook.com
+- **GitHub:** [https://github.com/luckyboy27](https://github.com/luckyboy27)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
